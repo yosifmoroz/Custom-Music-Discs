@@ -1,0 +1,26 @@
+{
+  "custom/slot_1": {
+    "sounds": [
+      {
+        "name": "custom_music_disks:custom/cfb4b544",
+        "stream": true
+      }
+    ]
+  },
+  "custom/slot_2": {
+    "sounds": [
+      {
+        "name": "custom_music_disks:custom/6af6b46a",
+        "stream": true
+      }
+    ]
+  },
+  "custom/slot_3": {
+    "sounds": [
+      {
+        "name": "custom_music_disks:custom/73c0f0f1",
+        "stream": true
+      }
+    ]
+  }
+}

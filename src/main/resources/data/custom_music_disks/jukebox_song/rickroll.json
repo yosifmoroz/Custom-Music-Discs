@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "item.custom_music_disks.rickroll.desc"
+  },
+  "length_in_seconds": 211,
+  "sound_event": "custom_music_disks:rickrolll"
+}

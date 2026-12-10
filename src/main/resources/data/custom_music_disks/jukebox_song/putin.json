@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "item.custom_music_disks.putin.desc"
+  },
+  "length_in_seconds": 225,
+  "sound_event": "custom_music_disks:myheartiscold"
+}

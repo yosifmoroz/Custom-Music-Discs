@@ -1,0 +1,10 @@
+{
+  "custom/slot_1": {
+    "sounds": [
+      {
+        "name": "custom_music_disks:custom/070e24be",
+        "stream": true
+      }
+    ]
+  }
+}
