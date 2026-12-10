@@ -1,0 +1,147 @@
+{
+  "mod_elements": [
+    {
+      "name": "Rickroll",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rickroll",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/custommusicdisks/item/RickrollItem.java",
+          "src/main/resources/data/custom_music_disks/jukebox_song/rickroll.json",
+          "src/main/resources/assets/custom_music_disks/models/item/rickroll.json"
+        ]
+      }
+    },
+    {
+      "name": "Putin",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "putin",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/custom_music_disks/models/item/putin.json",
+          "src/main/resources/data/custom_music_disks/jukebox_song/putin.json",
+          "src/main/java/net/mcreator/custommusicdisks/item/PutinItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Nigga",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nigga",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/custom_music_disks/models/item/nigga.json",
+          "src/main/java/net/mcreator/custommusicdisks/item/NiggaItem.java",
+          "src/main/resources/data/custom_music_disks/jukebox_song/nigga.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "rickroll",
+      "files": [
+        "rick_astley_-_never_gonna_give_you_up_official_video_4k_remaster"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "rickroll1",
+      "files": [
+        "rickroll"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "rickrolll",
+      "files": [
+        "rickroll"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "myheartiscold",
+      "files": [
+        "my_heart_is_cold"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    },
+    {
+      "name": "naynigganaynay",
+      "files": [
+        "naynigganaynay"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    }
+  ],
+  "tag_elements": {
+    "ITEMS:minecraft:music_discs": [
+      "~Nigga@CUSTOM:Nigga",
+      "~Putin@CUSTOM:Putin",
+      "~Rickroll@CUSTOM:Rickroll"
+    ],
+    "ITEMS:minecraft:piglin_loved": [
+      "~Nigga@CUSTOM:Nigga",
+      "~Putin@CUSTOM:Putin"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "subtitles.rickroll": "",
+      "item.custom_music_disks.rickroll": "Music Disk",
+      "item.custom_music_disks.rickroll.desc": "Rick Astley - Never Gonna Give You Up",
+      "subtitles.rickroll1": "",
+      "subtitles.rickrolll": "",
+      "subtitles.myheartiscold": "",
+      "item.custom_music_disks.putin": "Music disk",
+      "item.custom_music_disks.putin.desc": "Bad History - PUTIN (My Heart Is Cold)",
+      "subtitles.naynigganaynay": "",
+      "item.custom_music_disks.nigga.desc": "Nay Nigga Nay Nay",
+      "item.custom_music_disks.nigga": "Music Disc"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/custommusicdisks/init/CustomMusicDisksModItems.java",
+      "src/main/resources/assets/custom_music_disks/sounds.json",
+      "src/main/java/net/mcreator/custommusicdisks/init/CustomMusicDisksModSounds.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/custommusicdisks/init/CustomMusicDisksModTabs.java",
+      "src/main/java/net/mcreator/custommusicdisks/CustomMusicDisksMod.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "custom_music_disks",
+    "modName": "Custom Music Disks",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "net.mcreator.custommusicdisks"
+  },
+  "mcreatorVersion": 202600349611
+}

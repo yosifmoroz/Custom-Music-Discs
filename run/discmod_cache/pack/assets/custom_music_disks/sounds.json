@@ -1,0 +1,10 @@
+{
+  "custom/slot_1": {
+    "sounds": [
+      {
+        "name": "custom_music_disks:custom/0cfacad2",
+        "stream": true
+      }
+    ]
+  }
+}

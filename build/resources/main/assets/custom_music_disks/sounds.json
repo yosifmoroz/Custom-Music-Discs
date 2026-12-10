@@ -1,0 +1,42 @@
+{
+  "rickroll": {
+    "sounds": [
+      {
+        "name": "custom_music_disks:rick_astley_-_never_gonna_give_you_up_official_video_4k_remaster",
+        "stream": false
+      }
+    ]
+  },
+  "rickroll1": {
+    "sounds": [
+      {
+        "name": "custom_music_disks:rickroll",
+        "stream": false
+      }
+    ]
+  },
+  "rickrolll": {
+    "sounds": [
+      {
+        "name": "custom_music_disks:rickroll",
+        "stream": false
+      }
+    ]
+  },
+  "myheartiscold": {
+    "sounds": [
+      {
+        "name": "custom_music_disks:my_heart_is_cold",
+        "stream": false
+      }
+    ]
+  },
+  "naynigganaynay": {
+    "sounds": [
+      {
+        "name": "custom_music_disks:naynigganaynay",
+        "stream": false
+      }
+    ]
+  }
+}

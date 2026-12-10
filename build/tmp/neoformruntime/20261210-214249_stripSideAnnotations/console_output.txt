@@ -1,0 +1,18 @@
+--------------------------------------------------------------------------------
+
+Command-Line:
+ - C:\Program Files\Eclipse Adoptium\jdk-21.0.11.10-hotspot\bin\java.exe
+ - -jar
+ - C:\Users\PC-Admin\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mergetool\1.1.7\3d41564f78f123d64573cae7948014baf3aaba3f\mergetool-1.1.7-fatjar.jar
+ - --strip
+ - --input
+ - C:\Users\PC-Admin\.gradle\caches\neoformruntime\intermediate_results\rename_55107c11691902d1b8867b646698d5a4580ef918_output.jar
+ - --output
+ - ./output.jar
+ - --data
+ - sas\forge.sas
+--------------------------------------------------------------------------------
+
+Input:  C:\Users\PC-Admin\.gradle\caches\neoformruntime\intermediate_results\rename_55107c11691902d1b8867b646698d5a4580ef918_output.jar
+Output: C:\Users\PC-Admin\MCreatorWorkspaces\custom_music_disks 1.20.1 Forge\build\tmp\neoformruntime\20261210-214249_stripSideAnnotations\.\output.jar
+Data:   C:\Users\PC-Admin\MCreatorWorkspaces\custom_music_disks 1.20.1 Forge\build\tmp\neoformruntime\20261210-214249_stripSideAnnotations\sas\forge.sas
